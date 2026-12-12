@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-0T_02JD7.js","assets/schedule-math-JHCXMjy1.js","assets/dist-BNsI1B2h.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-BIVxjlsu.js";import{r as t}from"./dist-BNsI1B2h.js";var n=t(`AlalarmNative`,{web:()=>e(()=>import(`./web-0T_02JD7.js`).then(e=>new e.AlalarmNativeWeb),__vite__mapDeps([0,1,2]))});export{n as t};

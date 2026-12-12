@@ -1,0 +1,1 @@
+import{L as e,W as t}from"./index-Dc6E-DfW.js";var n=t(({app:t})=>{let n=e();t.use(n)});export{n as default};
