@@ -1,0 +1,1 @@
+import{V as e,W as t}from"./index-CYwrdmFb.js";var n=t(async()=>{await e()});export{n as default};

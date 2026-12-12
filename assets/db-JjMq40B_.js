@@ -1,1 +1,0 @@
-import{V as e,W as t}from"./index-Dc6E-DfW.js";var n=t(async()=>{await e()});export{n as default};
